@@ -1,0 +1,82 @@
+ID,Year,Title,Authors,Item_Type,Decision
+1,2022,Identification and Classification of Risk Factors in Distributed Agile Software Development,"Khanna, Esha; Popli, Rashmi; Chauhan, Naresh",journalArticle,INCLUDED
+2,2026,Integrating Risk Management and Monitoring Strategies in Agile Software Development,"Alsalman, Firdews A.",journalArticle,INCLUDED
+3,2021,Assessing the Risk of Software Development in Agile Methodologies Using Simulation,"Lunesu, Maria Ilaria; Tonelli, Roberto; Marchesi, Lodovica; Marchesi, Michele",journalArticle,INCLUDED
+4,2022,What Makes Agile Software Development Agile?,"Kuhrmann, Marco; Tell, Paolo; Hebig, Regina; Klünder, Jil; Münch, Jürgen; Linssen, Oliver; Pfahl, Dietmar; Felderer, Michael; Prause, Christian R.; MacDonell, Stephen G.; Nakatumba-Nabende, Joyce; Raffo, David; Beecham, Sarah; Tüzün, Eray; López, Gustavo; Paez, Nicolas; Fontdevila, Diego; Licorish, Sherlock A.; Küpper, Steffen; Ruhe, Günther; Knauss, Eric; Özcan-Top, Özden; Clarke, Paul; McCaffery, Fergal; Genero, Marcela; Vizcaino, Aurora; Piattini, Mario; Kalinowski, Marcos; Conte, Tayana; Prikladnicki, Rafael; Krusche, Stephan; Coşkunçay, Ahmet; Scott, Ezequiel; Calefato, Fabio; Pimonova, Svetlana; Pfeiffer, Rolf-Helge; Schultz, Ulrik Pagh; Heldal, Rogardt; Fazal-Baqaie, Masud; Anslow, Craig; Nayebi, Maleknaz; Schneider, Kurt; Sauer, Stefan; Winkler, Dietmar; Biffl, Stefan; Bastarrica, Maria Cecilia; Richardson, Ita",journalArticle,EXCLUDED
+5,2024,Factors Affecting Agile Software Project Success,"Binboga, Burcu; Altin Gumussoy, Cigdem",journalArticle,EXCLUDED
+6,2024,Developing an Agile Cybersecurity Framework With Organizational Culture Approach Using Q Methodology,"Handri, Eko Yon; Indra Sensuse, Dana; Tarigan, Avinanta",journalArticle,INCLUDED
+7,2020,Conceptual Framework for Auditing Agile Projects,"Mkoba, Elizabeth; Marnewick, Carl",journalArticle,EXCLUDED
+8,2024,Using Axiomatic Design and Fuzzy Axiomatic Design for Risk Management in Software Development,"Kepkep, Taner Behçet; Durmuşoğlu, Alptekín; Derelí, Türkay",journalArticle,INCLUDED
+9,2020,The Role of Project Manager in Agile Software Teams: A Systematic Literature Review,"Gandomani, Taghi Javdani; Tavakoli, Zeinab; Zulzalil, Hazura; Farsani, Hadi Khosravi",journalArticle,EXCLUDED
+10,2025,RECTV: Enhancing Agile Decision-Making in Startups Through Value-Driven Requirements Prioritization,"Pattyn, Frédéric; Kazmi, Rafaqat; Goetz, Peter; Aldhahri, Afnan; Aqsa",journalArticle,EXCLUDED
+11,2022,Automated Risk Management Based Software Security Vulnerabilities Management,"Althar, Raghavendra Rao; Samanta, Debabrata; Kaur, Manjit; Singh, Dilbag; Lee, Heung-No",journalArticle,INCLUDED
+12,2022,Factors Affecting On-Time Delivery in Large-Scale Agile Software Development,"Kula, Elvan; Greuter, Eric; van Deursen, Arie; Gousios, Georgios",journalArticle,INCLUDED
+13,2026,AQUA: An Agile Process to Develop Quantum Annealing Applications,"Marchesi, Lodovica; Nasharti, Amal; Marchesi, Michele",journalArticle,EXCLUDED
+14,2026,An Agile Management Framework for IoT Projects: Lessons from Architecture-Centered Case Studies,"Cardona, Jairo; Viloria-N´ u˜nez, Cesar; Ahumada-Tello, Eduardo; Sanmartin-Mendoza, Paul",journalArticle,INCLUDED
+15,2026,HEEEM: A Hybrid Ensemble Effort Estimation Model for Agile and DevOps Development,"Ruk, Sadaquat Ali; Mahmood, Yasir; Azmi, Azri; Azmi, Nurulhuda Firdaus Mohd; Bouktif, Salah; Gul, Sehar",journalArticle,INCLUDED
+16,2025,Application of PPM in Software Development Small Firms—A Multiple Case Study Based on Peruvian Firms,"Flores, Luis Alberto; Antonio Pow-Sang Portillo, Jose",journalArticle,EXCLUDED
+17,2025,A Systemic Approach to Machine Learning Project Management,"Uysal, Murat Pasa; Akturk, Ersin",journalArticle,EXCLUDED
+18,2025,DevOps Integration With Capability Model Maturity Integration: A Systematic Mapping Review,"Rajab, Rania; Alnoukari, Mouhib",journalArticle,EXCLUDED
+19,2020,An Information Theoretic Approach to Platform Technology Selection to Aid Influence Operations,"Hartong, Mark W; Roddy, Sandi A.",journalArticle,EXCLUDED
+20,2024,An End-to-End Platform for Managing Third-Party Risks in Oil Pipelines,"Casas, Edmundo; Ramos, Leo; Romero, Cristian; Rivas-Echeverría, Francklin; Cerpa, Dunetchka; Hernández, Pablo; Orellana, Gonzalo; Luis Ibarra, José; Rosas Albrecht, Carlos; Cuevas, Natalia; Carlos Gallardo Hurtado, Juan",journalArticle,EXCLUDED
+21,2023,"Revenue Models for Digital Servitization: A Value Capture Framework for Designing, Developing, and Scaling Digital Services","Linde, Lina; Frishammar, Johan; Parida, Vinit",journalArticle,EXCLUDED
+22,2021,"A Design Change, Knowledge, and Project Management Flight Simulator for Product and Project Success","Jonkers, Raymond K.; Eftekhari Shahroudi, Kamran",journalArticle,EXCLUDED
+23,2025,How Successful Are Principles-Based Project Management Methodologies?,"Svejvig, Per; Kock, Alexander; Hansen, Lars Kristian",journalArticle,EXCLUDED
+24,2020,Project Management in Data Warehouse Implementations: A Literature Review,"Bogojevic, Petar",journalArticle,EXCLUDED
+25,2022,A Cloud-Based Computing Framework for Artificial Intelligence Innovation in Support of Multidomain Operations,"Robertson, James; Fossaceca, John M; Bennett, Kelly W.",journalArticle,EXCLUDED
+26,2026,Scrum for Safety-Critical Software Development: Understanding the Applications of an Agile Methodology in Rigid Development Environments,"Del Campo, Francis Carlo Clemente; Cruz, John Reniel; Cruz, Khenjie; Pangan, Efraim Jededia; Fronda, Roma Joy",conferencePaper,INCLUDED
+27,2023,Implementing a Simplified Risk Management Approach in Agile Software Development: An Experience Report,"dos Santos, Julio Cesar; Coelho, Vicente Pinto Alves; Fonseca, Felipe Mello; Mendonça, Diogo Silveira",conferencePaper,INCLUDED
+28,2023,Towards a Recommender System-based Process for Managing Risks in Scrum Projects,"Sousa Neto, Ademar; Ramos, Felipe; Albuquerque, Danyllo; Dantas, Emanuel; Perkusich, Mirko; Almeida, Hyggo; Perkusich, Angelo",conferencePaper,INCLUDED
+29,2022,MetaSEnD: A Security Enabled Development Life Cycle Meta-Model,"Granata, Daniele; Rak, Massimiliano; Salzillo, Giovanni",conferencePaper,INCLUDED
+30,2024,Risk Aware Test Planning Model for Large Scale Agile Software Development Projects,"Marri, Pushpendar Reddy",journalArticle,INCLUDED
+31,2025,Framework for Modeling Risk Factors in Green Agile Software Development for GSD Vendors,"Rashid, Nasir",journalArticle,INCLUDED
+32,2021,A conceptual framework for effective management of conflict risk within Agile software development environments,"Tshabalala, Mothepane M.; Khoza, Lucas T.",journalArticle,INCLUDED
+33,2026,Integrating Traditional Risk Management Practices with Agile Software Development: A Hybrid Framework for Improved Risk Handling,"Nidheesh Sharma, Dr Neha Gupta",journalArticle,INCLUDED
+34,2026,A Deep Learning Approach to Analyzing Historical Project Metadata for Pre-emptive Risk Mitigation in Agile Software Development,"Favour, Kadosh; Peace, Samuel; Sylvia, Mumbi; Adebayo, Hephzibah; Qwami, Stephen; Elly, Billy; Elly, Abilly; Aso, Praise",journalArticle,INCLUDED
+35,2020,Risk management in Agile Software Development projects: Designing a process model with a qualitative approach,"Feizi, Kamran; Asadi Gharabaghi, Mehdi; Olfat, Laya; Taghavifard, Mohammad Taghi",journalArticle,INCLUDED
+36,2026,ARM-AI: A HUMAN-CENTRED FRAMEWORK FOR AI-ASSISTED RISK MANAGEMENT IN AGILE SOFTWARE PRODUCT DEVELOPMENT.,"Iuonas, Claudiu Florin; Dragomir, Diana Cristina; Titu, Aurel Mihail",journalArticle,INCLUDED
+37,2024,Towards a framework for risk identification and mitigation in Agile software re-engineering: A case study,"Fasching, Chiara Maria",thesis,INCLUDED
+38,2020,Risk Mitigation Framework for Agile Global Software Development,"Podari, Zuriyaninatasa; Arbain, Adila Firdaus; Ibrahim, Noraini; Sudarmilah, Endah",conferencePaper,INCLUDED
+39,,My library - Google Scholar,,webpage,EXCLUDED
+40,2022,User story risk prioritization model for agile software development,"Thanomwong, Phornhathai; Senivongse, Twittie",conferencePaper,INCLUDED
+41,2022,Strategic risk management model for agile software development: case of global pharmaceutical enterprise,"Miyake, Tetsuro; Masuda, Yoshimasa; Deguchi, Katsura; Iwasaki, Masashi; Obanayama, Kazuya; Miura, Kasei",bookSection,INCLUDED
+42,2025,A semantic model for risk management in distributed agile software development environment,"Jugdoyal, Mokshda; Nagowah, Soulakshmee D.",journalArticle,INCLUDED
+43,2026,Analysis of Risk Assessment Framework Using Agile Methodology and Computer-Aided Software Engineering Tools,"Monageng, Thapelo; Esiefarienrhe, Bukohwo Michael",journalArticle,INCLUDED
+44,2025,A novel risk-based testing framework for distributed agile software development.,"Khanna, Esha; Popli, Rashmi; Chauhan, Naresh",journalArticle,INCLUDED
+45,2021,Artificial intelligence based risk management framework for distributed agile software development,"Khanna, Esha; Popli, Rashmi; Chauhan, Naresh",conferencePaper,INCLUDED
+46,2026,Model Context Protocol (MCP) at First Glance: Studying the Security and Maintainability of MCP Servers,"Hasan, Mohammed Mehedi; Li, Hao; Fallahzadeh, Emad; Rajbahadur, Gopi Krishnan; Adams, Bram; Hassan, Ahmed E.",preprint,EXCLUDED
+47,2026,HYDRA: A Hybrid Heuristic-Guided Deep Representation Architecture for Predicting Latent Zero-Day Vulnerabilities in Patched Functions,"Farhad, Mohammad; Rahman, Sabbir; Dass, Shuvalaxmi",preprint,EXCLUDED
+48,2026,Building Trust in the Skies: A Knowledge-Grounded LLM-based Framework for Aviation Safety,"Iyengar, Anirudh; Tiselska, Alisa; Samaraweera, Dumindu; Liu, Hong",preprint,EXCLUDED
+49,2026,Hybrid-Code v2: Zero-Hallucination Clinical ICD-10 Coding via Neuro-Symbolic Verification and Automated Knowledge Base Expansion,"Yu, Yunguo",preprint,EXCLUDED
+50,2026,Uncovering Hidden Inclusions of Vulnerable Dependencies in Real-World Java Projects,"Schott, Stefan; Ponta, Serena Elisa; Fischer, Wolfram; Klauke, Jonas; Bodden, Eric",preprint,EXCLUDED
+51,2026,Integrative Analysis of Risk Management Methodologies in Data Science Projects,"Feitosa, Sabrina Delmondes da Costa",preprint,EXCLUDED
+52,2026,From Agent Output to Authorized Transition,"Koch, Christopher",preprint,EXCLUDED
+53,2025,Model-Driven Quantum Code Generation Using Large Language Models and Retrieval-Augmented Generation,"Siavash, Nazanin; Moin, Armin",preprint,EXCLUDED
+54,2026,KRONE: Scalable LLM-Augmented Log Anomaly Detection via Hierarchical Abstraction,"Ma, Lei; Liu, Jinyang; Zhang, Tieying; VanNostrand, Peter M.; Hofmann, Dennis M.; Cao, Lei; Rundensteiner, Elke A.; Chen, Jianjun",preprint,EXCLUDED
+55,2026,DBRepro: Automated Database Synthesis via a Hybrid Constraint-Solving Approach for Reproducing Slow Queries,"Zhang, Zhaoyang; Liu, Shuang; Xu, Dengfeng; Lu, Wei; Leng, Jianquan; Du, Sheng; Du, Xiaoyong",preprint,EXCLUDED
+56,2026,Trajectory-Aware Benchmark Subset Selection for Cost-Efficient Software Engineering Agent Regression Testing,"Ayyad, Mahmoud; Wang, Zehao; Shin, Jiho; Zou, Ying; Adams, Bram",preprint,EXCLUDED
+57,2026,SoK: Agentic Skills -- Beyond Tool Use in LLM Agents,"Jiang, Yanna; Li, Delong; Deng, Haiyu; Ma, Baihe; Wang, Xu; Wang, Qin; Yu, Guangsheng",preprint,EXCLUDED
+58,2026,Heimdallr: Characterizing and Detecting LLM-Induced Security Risks in GitHub CI Workflows,"Ruan, Bonan; Fu, Yeqi; Zhang, Chuqi; Liu, Jiahao; Zeng, Jun; Liang, Zhenkai",preprint,EXCLUDED
+59,2026,HybridCodeAuthorship: A Benchmark Dataset for Line-Level Code Authorship Detection,"Patterson, Luke; Wang, Li; Faulkner, Adam",conferencePaper,EXCLUDED
+60,2026,"The Vibe Shift in Software Engineering: Evaluating AI-Led Conversational Programming for Performance, Cognition, and Responsible Adoption","Aribe, Sales G.; Labastida, Louie Jay S.",journalArticle,EXCLUDED
+61,2026,Securing the Dark Matter: A Semantic-Enhanced Neuro-Symbolic Framework for Supply Chain Analysis of Opaque Industrial Software,"Ning, Bowei; Zong, Xuejun; Lian, Lian; He, Kan; Sun, Yifei; Lei, Yuxiang; Vasilev, Plamen",preprint,EXCLUDED
+62,2026,Adoption of Large Language Models in Scrum Management: Insights from Brazilian Practitioners,"Perkusich, Mirko; Albuquerque, Danyllo; Araújo, Allysson Allex; Paixão, Matheus; Gheyi, Rohit; Kalinowski, Marcos; Perkusich, Angelo",preprint,EXCLUDED
+63,2026,Risk Architecture for AI-Native Engineering Teams: An Organizational Framework for Agentic System Governance,"Iyer, Laxmipriya Ganesh",preprint,EXCLUDED
+64,2026,Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution,"Fendley, Neil; Liu, Zhengyu; Guan, Aonan; Zhong, Jiacheng; Cao, Yinzhi",preprint,EXCLUDED
+65,2024,Future of Artificial Intelligence in Agile Software Development,"Mahboob, Mariyam; Ahmed, Mohammed Rayyan Uddin; Zia, Zoiba; Ali, Mariam Shakeel; Ahmed, Ayman Khaleel",preprint,EXCLUDED
+66,2024,A Systematic Literature Review on Reasons and Approaches for Accurate Effort Estimations in Agile,"Pasuksmit, Jirat; Thongtanunam, Patanamon; Karunasekera, Shanika",preprint,EXCLUDED
+67,2022,Enabling Autonomous Teams and Continuous Deployment at Scale,"Dingsøyr, Torgeir; Jørgensen, Magne; Carlsen, Frode Odde; Carlström, Lena; Engelsrud, Jens; Hansvold, Kine; Heibø-Bagheri, Mari; Røe, Kjetil; Sørensen, Karl Ove Vika",preprint,EXCLUDED
+68,2023,Implementing AI Ethics: Making Sense of the Ethical Requirements,"Agbese, Mamia; Mohanani, Rahul; Khan, Arif Ali; Abrahamsson, Pekka",preprint,EXCLUDED
+69,2023,Coding by Design: GPT-4 empowers Agile Model Driven Development,"Sadik, Ahmed R.; Brulin, Sebastian; Olhofer, Markus",preprint,EXCLUDED
+70,2025,Lessons from a Big-Bang Integration: Challenges in Edge Computing and Machine Learning,"Aneggi, Alessandro; Janes, Andrea",preprint,EXCLUDED
+71,2025,LLM as a code generator in Agile Model Driven Development,"Sadik, Ahmed R.; Brulin, Sebastian; Olhofer, Markus",preprint,EXCLUDED
+72,2025,Employee Performance when Implementing Agile Practices in an IT Workforce,"Mookadam, Muhammad Hamid Raza; Hanslo, Ridewaan",preprint,INCLUDED
+73,2021,How Can Human Values Be Addressed in Agile Methods? A Case Study on SAFe,"Hussain, Waqar; Shahin, Mojtaba; Hoda, Rashina; Whittle, Jon; Perera, Harsha; Nurwidyantoro, Arif; Shams, Rifat Ara; Oliver, Gillian",preprint,EXCLUDED
+74,2021,Software Development with Scrum: A Bibliometric Analysis and Profile,"Zagoranski, Peter Kokol Sašo; Kokol, Marko",preprint,EXCLUDED
+75,2021,Challenges of Adopting SAFe in the Banking Industry -- A Study Two Years after its Introduction,"Tengstrand, Sara Nilsson; Tomaszewski, Piotr; Borg, Markus; Jabangwe, Ronald",preprint,EXCLUDED
+76,2020,Do Scaling Agile Frameworks Address Global Software Development Risks? An Empirical Study,"Beecham, Sarah; Clear, Tony; Lal, Ramesh; Noll, John",preprint,INCLUDED
+77,2022,Collaborative Experience between Scientific Software Projects using Agile Scrum Development,"Baxter, A. L.; BenZvi, S. Y.; Bonivento, W.; Brazier, A.; Clark, M.; Coleiro, A.; Collom, D.; Colomer-Molla, M.; Cousins, B.; Orellana, A. Delgado; Dornic, D.; Ekimtcov, V.; ElSayed, S.; Rosso, A. Gallo; Godwin, P.; Griswold, S.; Habig, A.; Horiuchi, S.; Howell, D. A.; Johnson, M. W. G.; Juric, M.; Kneller, J. P.; Kopec, A.; Kopper, C.; Kulikovskiy, V.; Lamoureux, M.; Lang, R. F.; Li, S.; Lincetto, M.; Lindstrom, W.; Linvill, M. W.; McCully, C.; Migenda, J.; Milisavljevic, D.; Nelson, S.; Novoseltseva, R.; O'Sullivan, E.; Petravick, D.; Pointon, B. W.; Raj, N.; Renshaw, A.; Rumleskie, J.; Tapia, R.; Tseng, J. C. L.; Tunnell, C. D.; Vigorito, C. F.; Virtue, C. J.; Weaver, C.; Winslow, L.; Wolski, R.; Xu, X. J.; Xu, Y.",preprint,EXCLUDED
+78,2020,Agile Risk Management for Multi-Cloud Software Development,"Muntés-Mulero, Victor; Ripolles, Oscar; Gupta, Smrati; Dominiak, Jacek; Willeke, Eric; Matthews, Peter; Somosköi, Balázs",preprint,INCLUDED
+79,2022,Detecting Privacy Requirements from User Stories with NLP Transfer Learning Models,"Casillo, Francesco; Deufemia, Vincenzo; Gravino, Carmine",journalArticle,INCLUDED
+80,2021,Microservice Maturity of Organizations: towards an assessment framework,"Gouigoux, Jean-Philippe; Tamzalit, Dalila; Noppen, Joost",bookSection,EXCLUDED
+81,2021,A survey study of success factors in data science projects,"Martinez, Iñigo; Viles, Elisabeth; Olaizola, Igor G.",conferencePaper,EXCLUDED
