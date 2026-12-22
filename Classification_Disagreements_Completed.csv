@@ -1,0 +1,23 @@
+﻿Second classification: where the two authors differ (12 studies),,,,,,,,,,,,,,
+Red cells = codes differ. Orange = entry problem in the form (fix first). Discuss each red cell together and write the agreed code in the yellow cells. Write -- for none.,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+Study,Title,Lifecycle: Humna,Lifecycle: Khadija,Lifecycle: AGREED,Touchpoint: Humna,Touchpoint: Khadija,Touchpoint: AGREED,Context: Humna,Context: Khadija,Context: AGREED,Research type: Humna,Research type: Khadija,Research type: AGREED,Problem in form
+S4,Factors affecting agile software project success,"I, A","I, R","I, A",--,P,P,--,S,--,Evaluation,Evaluation,Evaluation,
+S8,Factors affecting on-time delivery in large-scale agile software development,"I, A","I, A","I, A",--,P,P,L,L,L,Evaluation,Evaluation,Evaluation,
+S13,Towards a recommender system-based process for managing risks in Scrum projects,R,"I, R","I, R",P,P,P,S,S,S,Solution,Solution,Solution,
+S16,Framework for modeling risk factors in green agile software development for GSD vendors,I,"I, A","I, A",--,"D, None",--,D,"D, G","D, G",Solution,Solution,Solution,Touchpoint has both D and None ticked
+S19,A deep learning approach to analyzing historical project metadata for pre-emptive risk mitigation in agile software development,M,"I, A, M","A, M",V,V,V,--,"S, T",--,Validation,Validation,Validation,T (IoT) ticked - is this study really about IoT?
+S20,Risk management in agile software development projects: Designing a process model with a qualitative approach,I,"I, R","I, R",--,P,P,--,S,--,Evaluation,Evaluation,Evaluation,
+S21,ARM-AI: A human-centred framework for AI-assisted risk management in agile software product development,M,"I, M","I, M","V, D",V,"V, D",--,"S, T",--,Experience,Experience,Experience,T (IoT) ticked - is this study really about IoT?
+S22,Towards a framework for risk identification and mitigation in agile software re-engineering: A case study,R,"I, R","I, R","P, V",P,"P, V",--,"S, T",--,Evaluation,Evaluation,Evaluation,T (IoT) ticked - is this study really about IoT?
+S23,Risk mitigation framework for agile global software development,R,"I, A, R","I, A, R",P,"D, None",P,D,D,D,Solution,Evaluation,Solution,Touchpoint has both D and None ticked
+S26,A semantic model for risk management in distributed agile software development environment,M,I,"I, M","V, D","D, None",D,D,D,D,Solution,Solution,Solution,Touchpoint has both D and None ticked
+S31,Do scaling agile frameworks address global software development risks? An empirical study,"A, M",I,"I, A, M",V,"D, None",V,"H, D, L","D, L","H, D, L",Evaluation,Evaluation,Evaluation,Touchpoint has both D and None ticked
+S33,Detecting privacy requirements from user stories with NLP transfer learning models,R,"I, M","I, R","P, V",P,P,--,"S, T",--,Evaluation,Solution,Solution,T (IoT) ticked - is this study really about IoT?
+,,,,,,,,,,,,,,
+"Agreement before discussion (Cohen's kappa, computed by Claude from the two forms):",,,,,,,,,,,,,,
+"Research type: 10 of 12 same, kappa = 0.73 (substantial)",,,,,,,,,,,,,,
+Lifecycle focus: 1 of 12 exactly the same; per-code kappa = 0.21 (fair). Khadija ticked I (identification) for all 12 studies.,,,,,,,,,,,,,,
+Scrum touchpoint: per-code kappa = 0.50 on the 8 rows without a form problem,,,,,,,,,,,,,,
+Context: 4 of 12 exactly the same; per-code kappa = 0.46. The paper's rule: hybrid only if the study came in under IC3; any other context only if the title says so.,,,,,,,,,,,,,,
+"Codes: I identification, A assessment, R response planning, M monitoring | P backlog/planning, V review/retro, D daily scrum, C architecture/compliance | H hybrid, S Scrum, D distributed/GSD, L large-scale, G regulated/safety-critical, T IoT",,,,,,,,,,,,,,

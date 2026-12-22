@@ -1,0 +1,22 @@
+Second classification form (second author),,,,,,,,,,,,,,,,,,,,,,,
+"Read each paper, then fill the yellow cells. Put x in every column that applies. If no Scrum touchpoint or no context applies, put x under None.",,,,,,,,,,,,,,,,,,,,,,,
+Work alone. Do not look at Table 8 of the paper or at the first author's codes. The Codes sheet explains each code. The grey row is an example only.,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,Lifecycle (at least one),,,,Scrum touchpoint,,,,,Agile context,,,,,,,Pick one,,
+ID,Study,Year,Title,Link,I,A,R,M,P,V,D,C,,H,S,D,L,G,T,,Research type,Notes,Check
+Example,Example et al.,2024,(made-up study),,,,x,x,x,,x,,,,x,,,,,,Solution,Risk backlog checked in the daily meeting,
+S4,Binboga et al.,2024,Factors affecting agile software project success,Search the title,x,,x,,x,,,,,,x,,,,,,Evaluation,Empirical survey evaluating critical success factors in Agile projects; emphasizes risk awareness in backlog planning.,OK
+S8,Kula et al.,2022,Factors affecting on-time delivery in large-scale agile software development,Search the title,x,x,,,x,,,,,,,,x,,,,Evaluation,"Mixed-methods case study (ING, N=185 teams) assessing delay risk factors and requirement refinement in large-scale Agile.",OK
+S13,Sousa Neto et al.,2023,Towards a recommender system-based process for managing risks in Scrum projects,Search the title,x,,x,,x,,,,,,x,,,,,,Solution,Proposes a recommender system that suggests relevant risk factors and mitigation actions during Scrum sprint planning.,OK
+S16,Rashid,2025,Framework for modeling risk factors in green agile software development for GSD vendors,Search the title,x,x,,,,,x,,x,,,x,,x,,,Solution,Proposes a framework modeling sustainability and environmental risk factors in Green Agile for GSD vendors.,OK
+S19,Favour et al.,2026,A deep learning approach to analyzing historical project metadata for pre-emptive risk mitigation in agile software development,Search the title,x,x,,x,,x,,,,,x,,,,x,,Validation,Validates a deep learning model on repository metadata for continuous pre-emptive risk prediction prior to sprint releases.,OK
+S20,Feizi et al.,2020,Risk management in agile software development projects: Designing a process model with a qualitative approach,Open,x,,x,,x,,,,,,x,,,,,,Evaluation,Qualitative grounded theory study designing and evaluating a 5-stage risk management process model integrated with Scrum.,OK
+S21,Iuonas et al.,2026,ARM-AI: A human-centred framework for AI-assisted risk management in agile software product development,Open,x,,,x,,x,,,,,x,,,,x,,Experience Report,"Practitioner experience report presenting ARM-AI, a human-centred AI-assisted risk management framework for Agile products.",OK
+S22,Fasching,2024,Towards a framework for risk identification and mitigation in agile software re-engineering: A case study,Open,x,,x,,x,,,,,,x,,,,x,,Evaluation,Case study evaluating a risk identification and mitigation framework during Agile software re-engineering.,OK
+S23,Podari et al.,2020,Risk mitigation framework for agile global software development,Open,x,x,x,,,,x,,x,,,x,,,,,Evaluation,Survey and case study evaluating a risk mitigation framework targeting communication and distance risks in GSD.,OK
+S26,Jugdoyal et al.,2025,A semantic model for risk management in distributed agile software development environment,Open,x,,,,,,x,,x,,,x,,,,,Solution,Proposes an ontology-based semantic model to standardize risk terminology across distributed Agile teams.,OK
+S31,Beecham et al.,2020,Do scaling agile frameworks address global software development risks? An empirical study,Open,x,,,,,,x,,x,,,x,x,,,,Evaluation,Empirical study investigating whether SAFe and DAD scaling frameworks mitigate 63 identified GSD risk factors.,OK
+S33,Casillo et al.,2022,Detecting privacy requirements from user stories with NLP transfer learning models,Open,x,,,x,x,,,,,,x,,,,x,,Solution,Proposes NLP transfer learning models to automatically detect privacy requirement risks in Agile user stories.,OK
+,,,,,,,,,,,,,,,,,,,,,,,
+Complete rows,,,12 of 12,,,,,,,,,,,,,,,,,,,,
+"Sample: 12 of the 33 studies (36.4%), drawn at random with a fixed seed (2026). S9 and S12 were left out because both authors have already discussed them.",,,,,,,,,,,,,,,,,,,,,,,
